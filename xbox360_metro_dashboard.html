@@ -288,6 +288,43 @@ body{margin:0;height:100%;overflow:hidden;background:linear-gradient(#7D7D7D 0,#
 .mpf{position:absolute;left:calc(40*var(--u));top:calc(80*var(--u));display:flex;width:calc(560*var(--u));height:calc(300*var(--u))}
 .mpl{width:48%;background:#fff;color:#222}.mpl div{padding:calc(7*var(--u)) calc(12*var(--u));border-bottom:1px solid #0002;font-size:max(12px,calc(16*var(--u)))}.mpl .sel{background:#107C10;color:#fff}
 .mps{flex:1;background:linear-gradient(#7a8085,#a9aeb1);padding:calc(14*var(--u));font-size:max(13px,calc(18*var(--u)))}.mps small{font-size:max(11px,calc(14*var(--u)))}
+.bing{width:calc(780*var(--u))}
+.sbox{position:relative;background:linear-gradient(#303030,#151515 40%,#0c0c0c)!important}
+.bph{position:absolute;left:calc(22*var(--u));font-size:calc(32*var(--u));font-weight:300;color:#fffc;pointer-events:none;white-space:nowrap}.bph i{font-style:normal;transition:opacity .45s}
+.blogo{transform:translateX(calc(-36*var(--u)))}
+.mc .mart{height:calc(165*var(--u))}.mview{height:calc(340*var(--u))}
+.mh2{text-align:left;padding:calc(3*var(--u)) calc(6*var(--u));font-size:max(10px,calc(12*var(--u)))}
+.mf{display:flex;justify-content:space-between;align-items:center;margin-top:calc(6*var(--u))}.mf img{height:calc(18*var(--u));filter:brightness(0) opacity(.55)}
+.mart.app{background:linear-gradient(#f1f3f5,#c5ccd2);align-items:center;justify-content:center}
+.mart.app i{width:62%;aspect-ratio:1;border-radius:22%;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:calc(46*var(--u));font-weight:600;color:#fff;box-shadow:0 calc(3*var(--u)) calc(8*var(--u)) #0006}
+
+#ps{position:fixed;inset:0;z-index:8;display:none;overflow:hidden;color:#555;font-family:"Segoe UI","Open Sans",system-ui,sans-serif;background:radial-gradient(ellipse at 50% 85%,#fff 0,#f3f3f3 35%,#d4d4d4 100%)}
+#ps.on{display:block}#ps .gload{background:none}#ps .mlg{color:#555}
+.psh{position:absolute;right:calc(30*var(--u));top:calc(28*var(--u));text-align:right;font-size:max(18px,calc(30*var(--u)));font-weight:300;color:#444}.psh small{display:block;font-size:max(11px,calc(15*var(--u)));color:#666}
+.psv{position:absolute;left:0;right:0;top:calc(130*var(--u));height:calc(300*var(--u));overflow:hidden}
+.psi .psv{animation:psin .6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes psin{from{opacity:0;transform:translateX(calc(90*var(--u)))}to{opacity:1;transform:none}}
+.pst{display:flex;gap:calc(20*var(--u));padding:calc(20*var(--u)) 0 0 calc(70*var(--u));height:100%;transition:transform .45s cubic-bezier(.2,.75,.2,1)}
+#ps.s3 .pst{transform:translateX(calc(-330*var(--u)))}#ps.signing .pst{transform:translateX(calc(230*var(--u)))}
+.pcol{display:flex;align-items:flex-end;gap:calc(8*var(--u));width:calc(290*var(--u));flex:none;cursor:pointer;transition:opacity .45s,transform .45s}
+.pav svg{height:calc(210*var(--u));width:auto;display:block;transform-origin:50% 100%;transition:transform .2s}.pav svg g{fill:#aab0b6}.pcol.sel .pav svg{transform:scale(1.13)}
+.ptx{position:relative;align-self:flex-start;margin-top:calc(55*var(--u));font-size:max(11px,calc(13*var(--u)));line-height:1.25}
+.ptx b{display:block;font-weight:300;font-size:max(14px,calc(20*var(--u)));transition:font-size .2s}.pcol.sel .ptx b{font-size:max(16px,calc(26*var(--u)))}
+.ptx>img{height:calc(22*var(--u));display:block;margin-bottom:4px}.gsi{height:calc(12*var(--u));filter:brightness(0) opacity(.5);vertical-align:middle}
+.psg{display:none;font-style:normal;color:#5fb219;font-size:max(11px,calc(13*var(--u)));position:absolute;top:calc(-24*var(--u));left:0;white-space:nowrap}
+#ps.signing .psg{display:block}#ps.signing .pcol:not(.sel){opacity:.25;transform:scale(.85)}
+.pskip{align-items:center;width:calc(130*var(--u))}.psk{--rh:110;--is:40;width:calc(110*var(--u));height:calc(110*var(--u));margin:0 0 calc(50*var(--u)) calc(10*var(--u))}.pcol.sel .psk{transform:scale(1.07);box-shadow:0 calc(5*var(--u)) calc(12*var(--u)) #0006}
+.apg{position:absolute;left:calc(60*var(--u));top:calc(120*var(--u));display:grid;grid-template-columns:repeat(4,calc(150*var(--u))) calc(160*var(--u));gap:calc(3*var(--u));align-items:start}
+.apt{all:unset;box-sizing:border-box;position:relative;width:calc(150*var(--u));height:calc(150*var(--u));cursor:pointer;color:#fff;overflow:hidden;transition:transform .16s,box-shadow .16s}
+.apt.sel{transform:scale(1.07);z-index:3;box-shadow:0 calc(6*var(--u)) calc(14*var(--u)) #0008}
+.apt>svg{position:absolute;left:50%;top:22%;width:42%;transform:translateX(-50%)}
+.apt .tl{position:absolute;left:calc(9*var(--u));right:calc(5*var(--u));bottom:calc(8*var(--u));font-size:max(11px,calc(15*var(--u)));line-height:1.12}.apt .wm{text-align:center;left:0;right:0;bottom:calc(30*var(--u))}
+.apt .nf{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:700 calc(24*var(--u))/1 "Bebas Neue",Impact,"Arial Narrow",sans-serif;letter-spacing:calc(3*var(--u))}
+.apt.ytb{grid-area:1/5;width:calc(160*var(--u));height:calc(160*var(--u));margin-top:calc(-10*var(--u))}.apt.ytb>svg.yt{top:calc(48*var(--u));width:calc(52*var(--u));left:calc(18*var(--u));transform:none}
+.ytt{position:absolute;left:calc(74*var(--u));top:calc(56*var(--u));color:#222;font-size:calc(22*var(--u));font-weight:700;letter-spacing:-1px}
+.apg{grid-template-columns:repeat(5,calc(150*var(--u)))}
+.apt.ytb{width:calc(150*var(--u));height:calc(150*var(--u));margin-top:0}.apt.ytb>svg.yt{top:calc(53*var(--u));width:calc(44*var(--u));left:calc(12*var(--u))}
+.ytt{left:calc(60*var(--u));top:calc(56*var(--u));font-size:calc(19*var(--u))}
 </style>
 </head>
 <body>
@@ -528,21 +565,21 @@ const HUBS=[
 {n:'home',cols:4,rows:3,cw:155,rh:110,tiles:[
  G(1,1,1,1,'Open Tray','ico_32x_OpticalMedia',{tray:1}),G(1,2,1,1,'My Pins','pin'),G(1,3,1,1,'Recent','clock'),
  A(2,1,2,2,'Xbox Live Gold','gold',{nocap:1,inert:1,txt:'Xbox Live Gold unlocks online multiplayer, free monthly games and member deals.'}),
- G(2,3,1,1,'Microsoft Movies & TV','clap'),G(3,3,1,1,'My Apps','ico_64x_Themes',{lib:1}),
+ G(2,3,1,1,'Microsoft Movies & TV','clap',{mkind:'Movies'}),G(3,3,1,1,'My Apps','ico_64x_Themes',{lib:1}),
  G(4,1,1,1,'Search','search',{search:1}),G(4,2,1,1,'Need Help?','help'),G(4,3,1,1,'My Games','ico_64x_controller',{games:1})]},
 {n:'social',cols:4,rows:4,cw:155,rh:82,is:26,tiles:[
- G(1,1,1,1,'Friends','ico_64x_friend',{badge:1,friends:1}),G(1,2,1,1,'Activity Feed','ico_32x_Buddies'),G(1,3,1,1,'Avatar Store','bag'),G(1,4,1,1,'Sign In or Out','ico_96x_ZuneLogo'),
+ G(1,1,1,1,'Friends','ico_64x_friend',{badge:1,friends:1}),G(1,2,1,1,'Activity Feed','ico_32x_Buddies'),G(1,3,1,1,'Avatar Store','bag',{mkind:'Themes'}),G(1,4,1,1,'Sign In or Out','ico_96x_ZuneLogo',{ps:1}),
  G(2,1,3,4,'MetroDasher',0,{avatar:1})]},
 {n:'games',cols:4,rows:3,cw:155,rh:110,tiles:[
  G(1,1,1,1,'My Games','ico_64x_controller',{games:1}),G(1,2,1,1,'Browse Games','bag',{mk:1}),G(1,3,1,1,'Search Games','search',{search:1}),
- G(2,1,1,1,'Add Ons','addon'),G(2,2,1,1,'Demos','ico_32x_controller_wA'),G(2,3,1,1,'A - Z','list'),
- A(3,1,2,2,'Call of Duty: Modern Warfare 3','cod'),A(3,3,1,1,'Forza Horizon 2','forza'),A(4,3,1,1,'GTA V','gta')]},
+ G(2,1,1,1,'Add Ons','addon',{mkind:'Games'}),G(2,2,1,1,'Demos','ico_32x_controller_wA',{mkind:'Games'}),G(2,3,1,1,'A - Z','list',{mkind:'Games'}),
+ A(3,1,2,2,'Call of Duty: Modern Warfare 3','cod',{mkind:'Games'}),A(3,3,1,1,'Forza Horizon 2','forza',{mkind:'Games'}),A(4,3,1,1,'GTA V','gta',{mkind:'Games'})]},
 {n:'movies & tv',cols:4,rows:2,cw:155,rh:165,is:40,tiles:[
  G(1,1,1,1,'My Video Apps','ico_64x_Themes',{lib:1}),G(1,2,1,1,'Search Movies & TV','search',{search:1}),
- G(2,1,1,1,'Microsoft Movies & TV','clap'),G(2,2,1,1,'New Releases','cal'),A(3,1,2,2,'Watch the Latest Hit Movies','movies')]},
+ G(2,1,1,1,'Microsoft Movies & TV','clap',{mkind:'Movies'}),G(2,2,1,1,'New Releases','cal',{mkind:'Movies'}),A(3,1,2,2,'Watch the Latest Hit Movies','movies',{mkind:'Movies'})]},
 {n:'apps',cols:4,rows:2,cw:155,rh:165,is:40,tiles:[
- G(1,1,1,1,'My Apps','ico_64x_Themes',{lib:1}),G(2,1,1,1,'New Releases','cal'),G(1,2,1,1,'Browse Apps','bag'),G(2,2,1,1,'Search Apps','search',{search:1}),
- A(3,1,2,2,'Top Entertainment Apps','appsart')]},
+ G(1,1,1,1,'My Apps','ico_64x_Themes',{lib:1}),G(2,1,1,1,'New Releases','cal',{mkind:'Apps'}),G(1,2,1,1,'Browse Apps','bag',{mkind:'Apps'}),G(2,2,1,1,'Search Apps','search',{search:1}),
+ A(3,1,2,2,'Top Entertainment Apps','appsart',{mkind:'Apps'})]},
 {n:'settings',cols:4,rows:2,cw:196,rh:165,is:44,tiles:[
  G(1,1,1,1,'System','console',{rows:[['Console','Xbox 360'],['Dashboard','2.0.17148.0'],['Storage','250 GB hard drive']]}),G(2,1,1,1,'Profile','ico_64x_Gamertiles',{prof:1,rows:[['Gamertag','MetroDasher'],['GamerScore','136,779'],['Zone','Pro']]}),
  G(3,1,1,1,'Preferences','list',{tg:[['Auto sign-in',1],['Notifications',1],['Show GamerScore',1]]}),G(4,1,1,1,'Kinect','ico_32x_camera',{dim:1,inert:1,tg:[['Kinect sensor',0]],txt:'No Kinect sensor detected.'}),
@@ -556,9 +593,9 @@ HUBS.forEach((h,i)=>{
  const b=document.createElement('button');b.textContent=h.n;b.setAttribute('role','tab');b.onclick=()=>show(i);tabs.appendChild(b);h.btn=b;
  let el;
  if(h.bing){el=document.createElement('div');el.className='bing';
-  el.innerHTML='<div class="blogo">'+S.bing+'bing</div><label class="sbox t" style="background:none"><input id="bq" type="text" placeholder="search xbox for games…" aria-label="Search Xbox for games" autocomplete="off">'+S.search+'</label>';
-  h.tiles[0].el=$('.sbox',el);const inp=$('#bq',el);h.inp=inp;
-  inp.onkeydown=e=>{e.stopPropagation();if(e.key==='Enter'){play('select');openSearch(inp.value)}else if(e.key==='Escape'){inp.blur()}};
+  el.innerHTML='<div class="blogo">'+S.bing+'bing</div><label class="sbox t" style="background:none"><span class="bph" id="bph">search xbox for <i id="bw">games…</i></span><input id="bq" type="text" aria-label="Search Xbox for games" autocomplete="off">'+S.search+'</label>';
+  h.tiles[0].el=$('.sbox',el);const inp=$('#bq',el);h.inp=inp;inp.oninput=()=>{$('#bph',el).style.visibility=inp.value?'hidden':'visible'};const W=['games…','music…','tv…','movies…','apps…'];let wi=0;setInterval(()=>{const w=$('#bw',el);w.style.opacity=0;setTimeout(()=>{wi=(wi+1)%5;w.textContent=W[wi];w.style.opacity=1},450)},2600);
+  inp.onkeydown=e=>{e.stopPropagation();if(e.key==='Enter'){play('select');inp.value.trim()?searchRes(inp.value):openSearch('')}else if(e.key==='Escape'){inp.blur()}};
   h.tiles[0].el.className='sbox';h.tiles[0].el.onclick=()=>{select(h,h.tiles[0]);play('select');inp.focus()};
  }else{el=document.createElement('div');el.className='hub';el.style.cssText='--cols:'+h.cols+';--rows:'+h.rows+';--cw:'+h.cw+';--rh:'+h.rh+(h.is?';--is:'+h.is:'');
   h.tiles.forEach(t=>{const b=document.createElement('button');b.className='t'+(t.art?' art':'')+(t.avatar?' avpanel':'')+(t.dim?' dim':'');
@@ -600,10 +637,11 @@ $('#mclose').onclick=()=>closeModal();modal.onclick=e=>{if(e.target===modal)clos
 const rowH=(l,v)=>'<div class="rw"><b>'+esc(l)+'</b><span>'+esc(v)+'</span></div>';
 function tgl(l,on){const r=document.createElement('div');r.className='rw';r.innerHTML='<b>'+esc(l)+'</b>';const s=document.createElement('button');s.className='sw'+(on?' on':'');s.setAttribute('role','switch');s.setAttribute('aria-checked',!!on);s.setAttribute('aria-label',l);s.onclick=()=>{const v=s.classList.toggle('on');s.setAttribute('aria-checked',v);toast(l+': '+(v?'on':'off'))};r.appendChild(s);return r}
 const tiles=()=>HUBS.flatMap((h,i)=>h.tiles.filter(t=>t.label&&!t.sbox).map(t=>({h,i,t})));
+const CAT=[['Games',['Forza Horizon 2','Minecraft: Xbox 360 Edition','Gears of War 3','Halo: Reach','Limbo','Braid','Peggle','Trials Fusion','Banjo-Kazooie','Castle Crashers']],['Music',['Neon Drive','Metro Nights','Silver Skyline','Digital Dreams','Pulse Wave','Midnight Arcade','Chrome Hearts','Afterglow']],['TV',['The Walking Dead','Breaking Bad','Doctor Who','Planet Earth','Top Gear','Game of Thrones','Sherlock']],['Movies',['Inception','The Matrix','Blade Runner','Interstellar','Mad Max: Fury Road','The Dark Knight','Toy Story']],['Themes',['Neon City','Silver Chrome','Deep Space','Forest Dawn','Sunset Drive','Arctic Light','Retro Arcade','Ocean Glass']],['Apps',['Netflix','YouTube','Spotify','Twitch','Skype','Hulu','Facebook','Twitter']]];
 function openSearch(q){q=(q||'').trim();const w=document.createElement('div');w.style.cssText='display:flex;flex-direction:column;gap:10px';
- const inp=document.createElement('input');inp.className='mi';inp.value=q;inp.placeholder='Search the dashboard…';inp.setAttribute('aria-label','Search');inp.onkeydown=e=>e.stopPropagation();
+ const inp=document.createElement('input');inp.className='mi';inp.value=q;inp.placeholder='Search games, music, tv, movies and apps…';inp.setAttribute('aria-label','Search');inp.onkeydown=e=>{e.stopPropagation();if(e.key==='Enter'&&inp.value.trim())searchRes(inp.value)};
  const out=document.createElement('div');out.style.cssText='display:flex;flex-direction:column;gap:6px';
- const draw=()=>{const s=inp.value.trim().toLowerCase();out.innerHTML='';const seen=new Set();tiles().filter(x=>s&&x.t.label.toLowerCase().includes(s)&&!seen.has(x.t.label+x.h.n)&&seen.add(x.t.label+x.h.n)).slice(0,8).forEach(x=>{const r=document.createElement('button');r.className='btn';r.textContent=x.t.label+' · '+x.h.n;r.onclick=()=>{closeModal(1);play('select');show(x.i);select(x.h,x.t)};out.appendChild(r)});if(s&&!out.children.length)out.textContent='No matches for “'+inp.value+'”.';if(!s)out.textContent='Type a game, app or setting.'};
+ const draw=()=>{const s=inp.value.trim().toLowerCase();out.innerHTML='';let n=0;CAT.forEach(([c,L])=>{const cm=s&&c.toLowerCase().includes(s);const m=(s?L.filter(t=>cm||t.toLowerCase().includes(s)):L.slice(0,2)).slice(0,5);if(!m.length)return;const h=document.createElement('div');h.style.cssText='color:#9a9;font-size:13px;margin-top:4px';h.textContent=s?c:'Popular '+c.toLowerCase();out.appendChild(h);m.forEach(t=>{n++;const r=document.createElement('button');r.className='btn';r.textContent=t;r.onclick=()=>{play('select');toast('Opening '+t+' · '+c)};out.appendChild(r)})});if(s&&!n)out.textContent='No matches for “'+inp.value+'” in digital games, music, tv, movies or apps.'};
  inp.oninput=draw;draw();w.append(inp,out);box('Search',ic('search'),w);setTimeout(()=>inp.focus(),30)}
 function openLib(){const keys=Object.keys(I).sort((a,b)=>a.localeCompare(b));const w=document.createElement('div');
  const inp=document.createElement('input');inp.className='mi';inp.placeholder='Filter icons';inp.setAttribute('aria-label','Filter icons');inp.onkeydown=e=>e.stopPropagation();
@@ -613,7 +651,7 @@ function openLib(){const keys=Object.keys(I).sort((a,b)=>a.localeCompare(b));con
 function openTile(t){
  if(t.inert){play('inactiveSelect');return}
  play(t.dim?'inactiveSelect':'select');
- if(t.mk)return mkOpen();if(t.prof)return profOpen();if(t.search)return openSearch('');if(t.lib)return openLib();
+ if(t.mk)return mkOpen();if(t.prof)return profOpen();if(t.ps)return psOpen();if(t.search)return openSearch('');if(t.mkind)return browseOpen(t.mkind);if(t.lib)return appsOpen();if(t.games)return gamesOpen();
  if(t.tray){const w=document.createElement('div');w.innerHTML='<div class="disc"></div><div class="tray" id="tr"><i></i></div>';const b=document.createElement('button');b.className='btn';b.textContent='Open tray';b.onclick=()=>{const o=$('#tr',w).classList.toggle('open');b.textContent=o?'Close tray':'Open tray';$('.disc',w).style.transform=o?'translateY(-8px) rotate(180deg)':''};w.appendChild(b);return box('Open Tray',ic(t.icon),[w])}
  if(t.games){const w=document.createElement('div');w.className='gm';[['Wide Brawl Soccer',0xb],['Dragon Shift',8],['Monkey Business',3],['Pirate Tide',5],['Panda Party',6],['Pixel Idol',7],['Night Hood',2],['Dog Days',9]].forEach(g=>{const d=document.createElement('div');d.innerHTML='<img alt="" src="'+av(g[1])+'">'+g[0];d.onclick=()=>toast('Launching '+g[0]);w.appendChild(d)});return box('My Games',ic(t.icon),[w])}
  if(t.friends){const f=[[9,'DogDays','Playing Dog Days','ico_32x_lobby'],[7,'PixelIdol','Online','ico_32x_Friend'],[5,'PirateTide','In a video chat','ico_32x_videochat'],[3,'MonkeyBiz','Beacon set','ico_32x_Beacons'],[0xc,'SkullRun','Offline','ico_32x_restriction']];
@@ -847,24 +885,32 @@ function hubH(){const s=MK.hs[MK.tab];
  const A=MK.tab===1?[['LIMBO','#3a3a3a'],['Castle Crashers','#c0392b'],['Peggle 2','#8e44ad']]:[['Call of Duty','#2a3a55'],['Halo: Reach','#3d5a3a'],['Rayman Legends','#e0a82e']];
  return '<div class="hub on mhub" style="--cols:4;--rows:3;--cw:150;--rh:100">'+HT.map((x,i)=>'<button class="t'+(i===s?' sel':'')+'" style="grid-area:'+(Math.floor(i/2)+1)+'/'+(i%2+1)+'"><span class="ti">'+ic(x[1])+'</span><span class="tl">'+x[0]+'</span></button>').join('')+
  A.map((a,j)=>'<button class="t art'+(s===6+j?' sel':'')+'" style="grid-area:'+(j?'3/'+(2+j):'1/3/span 2/span 2')+'">'+mkArt(a[1],a[0])+'</button>').join('')+'</div>'}
-function listH(s){return '<div class="mlh"><span>▾ sort by<br><b style="font-weight:400">top downloads</b></span><span class="mr">'+esc(s.t)+'<small id="mcn"></small></span></div><div class="mview"><div class="mtrk" id="mtrk">'+CV.map((c,i)=>'<div class="mc'+(i===s.sel?' sel':'')+'"><i class="mh2" style="background:'+(c[1]?'#e8851c':'#69b100')+'">'+(c[1]?'ARCADE':'XBOX 360')+'</i>'+mkArt(c[2],c[0])+'<div class="mn">'+esc(c[0])+'</div>'+stH(4)+'<div class="mf">Xbox One</div></div>').join('')+'</div></div>'}
+const genArt=c=>{let a=c[4]|0;const r=()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+ const h=r()*360|0,h2=(h+40+r()*120)|0;let sh='';
+ for(let i=0;i<4;i++){const k=r()*3|0,x=(r()*100)|0,y=(r()*130)|0,z=10+(r()*45|0),hh=(h+r()*90)|0,o=(.35+r()*.5).toFixed(2);
+  sh+=k===0?'<circle cx="'+x+'" cy="'+y+'" r="'+z+'" fill="hsl('+hh+' 70% 55%)" opacity="'+o+'"/>':k===1?'<rect x="'+x+'" y="'+y+'" width="'+(z*1.6|0)+'" height="'+(z*.7|0)+'" fill="hsl('+hh+' 80% 60%)" opacity="'+o+'" transform="rotate('+(r()*90-45|0)+' '+x+' '+y+')"/>':'<polygon points="'+x+','+y+' '+(x+z)+','+(y+(z*.4|0))+' '+(x+(z*.3|0))+','+(y+(z*1.2|0))+'" fill="hsl('+hh+' 75% 60%)" opacity="'+o+'"/>'}
+ return '<div class="mart" style="padding:0"><svg viewBox="0 0 100 130" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%"><rect width="100" height="130" fill="hsl('+h+' 60% 32%)"/><rect y="0" width="100" height="70" fill="hsl('+h2+' 65% 45%)" opacity=".6"/>'+sh+'<rect y="92" width="100" height="38" fill="#000" opacity=".35"/></svg><b style="position:relative">'+esc(c[0])+'</b></div>'};
+const GA=['Neon','Crimson','Silent','Golden','Rapid','Hidden','Frozen','Electric','Midnight','Lost','Iron','Cosmic','Wild','Shadow','Turbo','Pixel'],GN=['Falcon','Tide','Legacy','Run','Empire','Echo','Frontier','Harvest','Drift','Quest','Circuit','Saga','Rebellion','Garden','Odyssey','Pulse','Vault','Horizon','Titan','Ember'],GC=['Games','Music','TV','Movies','Apps'];
+const appArt=c=>'<div class="mart app"><i style="background:linear-gradient('+c[2]+',#222)">'+esc(c[0][0])+'</i></div>';
+const HC={Themes:'#d35400',Apps:'#16a085',Music:'#8e44ad',TV:'#2980b9',Movies:'#c0392b'};
+function listH(s){const L=s.items||CV;return '<div class="mlh"><span>⌄ sort by<br><b style="font-weight:300;font-size:1.5em">'+(s.sort||'top downloads')+'</b></span><span class="mr">'+esc(s.t)+'<small id="mcn"></small></span></div><div class="mview"><div class="mtrk" id="mtrk">'+L.map((c,i)=>{const cat=c[3],x=cat&&cat!=='Games';return '<div class="mc'+(i===s.sel?' sel':'')+'"><i class="mh2" style="background:'+(x?HC[cat]:c[1]?'#e8851c':'#69b100')+'">'+(x?cat.toUpperCase():c[1]?'ARCADE':'XBOX 360')+'</i>'+(c[4]!==undefined?genArt(c):cat==='Apps'?appArt(c):mkArt(c[2],c[0]))+'<div class="mn">'+esc(c[0])+'</div>'+stH(4)+'<div class="mf">'+(x?'<span></span>':'<span>⊕ Xbox One</span>'+gimg('ico_32x_controller',''))+'</div></div>'}).join('')+'</div></div>'}
 function mkSel(s,f){const t=$('#mtrk',mk);if(!t)return;[...t.children].forEach((e,i)=>e.classList.toggle('sel',i===s.sel));
  const cw=t.children[1].offsetLeft-t.children[0].offsetLeft,x='translateX('+(-Math.max(0,s.sel-1)*cw)+'px)';
  if(f){t.style.transition='none';t.style.transform=x;t.offsetWidth;t.style.transition=''}else t.style.transform=x;$('#mcn',mk).textContent=(s.sel+1)+' of '+s.n}
-function detH(s){const c=CV[s.g],T=['overview','details','extras','gallery'];
+function detH(s){const c=(s.items||CV)[s.g],T=['overview','details','extras','gallery'];
  const hd='<div class="mdt">'+T.map((t,i)=>'<span class="'+(i===s.tab?'on':'')+'">'+t+'</span>').join('')+'</div><div class="mr mtt">'+esc(c[0])+'</div>';
  if(s.tab===0)return hd+'<div class="mov"><div class="mtl">'+[['Purchase','£'+(c[1]?'9.99':'24.99')],['Rate',''],['Pin to Home','']].map((x,i)=>'<button class="t'+(i===s.ds?' sel':'')+'"><b style="font-weight:400">'+x[0]+'</b><small>'+x[1]+'</small></button>').join('')+'</div>'+mkArt(c[2],c[0])+'<div class="min">'+stH(4)+'<br>Xbox 360 Game<br>Multiplayer: Online<br>Co-op: Local<br>Xbox One Compatible</div></div>';
  if(s.tab===1)return hd+'<div class="mdd"><p><b>Developer</b><br>Studio Example<br><br><b>Publisher</b><br>Example Games<br><br><b>Genre</b><br>Action &amp; Adventure</p><p><b class="or">Local Capabilities</b><br>HDTV 720p · Dolby Digital<br><b class="or">Online Capabilities</b><br>Co-op 2 · Leaderboards · Voice</p><p>Placeholder description for this demo title, standing in for the real marketplace text.</p></div>';
  if(s.tab===2)return hd+'<div class="mex">'+['Picture Pack 1','Picture Pack 2','Premium Theme'].map((x,i)=>'<button class="t'+(i===s.ds?' sel':'')+'"><small>£1.29</small><b style="font-weight:400">'+esc(c[0].split(':')[0])+' - '+x+'</b></button>').join('')+'</div>';
  return hd+'<div class="mgl">'+mkArt(c[2],c[0])+'</div>'}
-function mkR(){const s=mkTop();mk.innerHTML='<div class="mbody">'+(!s?'<nav class="mtabs">'+MT.map((t,i)=>'<span class="'+(i===MK.tab?'on':'')+'">'+t+'</span>').join('')+'</nav>'+hubH():s.k==='list'?listH(s):s.k==='prof'?profH(s):detH(s))+'</div>'+mkLeg;if(s&&s.k==='list')mkSel(s,1)}
+function mkR(){const s=mkTop();mk.innerHTML='<div class="mbody">'+(!s?'<nav class="mtabs">'+MT.map((t,i)=>'<span class="'+(i===MK.tab?'on':'')+'">'+t+'</span>').join('')+'</nav>'+hubH():s.k==='list'?listH(s):s.k==='prof'?profH(s):s.k==='apps'?appsH(s):detH(s))+'</div>'+mkLeg;if(s&&s.k==='list')mkSel(s,1)}
 const mkDip=()=>mk.firstChild.classList.add('fx');
 async function mkGo(ms){MK.busy=1;mk.innerHTML='<div class="gload"><i class="gspin"></i></div>'+mkLeg;await Wf(ms);mkR();mkDip();MK.busy=0}
 function mkOpen(){if(MK.on)return;MK.on=1;MK.st=[];mk.classList.add('on');play('guide_open');mkR()}
 function mkClose(){MK.on=0;mk.classList.remove('on');play('guide_close')}
 window.addEventListener('keydown',e=>{if(!MK.on)return;e.preventDefault();e.stopImmediatePropagation();if(MK.busy)return;
  const k=e.key,s=mkTop(),d={ArrowUp:'U',ArrowDown:'D',ArrowLeft:'L',ArrowRight:'R'}[k],q=k==='q'||k==='Q'||k==='PageUp'?-1:k==='e'||k==='E'||k==='PageDown'?1:0;
- if(k==='Escape'||k==='Backspace'||k==='b'||k==='B'){play('back');if(s&&s.k!=='prof'){MK.st.pop();mkGo(1000)}else mkClose();return}
+ if(k==='Escape'||k==='Backspace'||k==='b'||k==='B'){play('back');if(s&&s.k!=='prof'&&!s.root){MK.st.pop();mkGo(1000)}else mkClose();return}
  if(k==='y'||k==='Y'||k==='x'||k==='X'){toast('Marketplace search isn’t available in this demo');return}
  if(!s){const sh=v=>{const n=MK.tab+v;if(n<0||n>2)return;MK.tab=n;play('tab');mkR();mkDip()};
   if(q||(MK.tab===0&&(d==='L'||d==='R'))){sh(q||(d==='R'?1:-1));return}
@@ -875,9 +921,10 @@ window.addEventListener('keydown',e=>{if(!MK.on)return;e.preventDefault();e.stop
    else if(h===4){toast('Search Games isn’t available in this demo');return}
    else MK.st.push({k:'list',t:HT[h][0],n:h===3?441:h===5?459:120,sel:0});
    mkGo(1300)}return}
+ if(s.k==='apps'){if(d){let v=s.sel;if(d==='R')v=v===3?8:v<7?v+1:v;if(d==='L')v=v===8?3:v%4?v-1:v;if(d==='D'&&v<4)v+=4;if(d==='U'&&v>3&&v<8)v-=4;if(v!==s.sel){s.sel=v;play('focus');mkR()}}else if(k==='Enter'||k===' '){play('select');toast('Opening '+AP[s.sel][0]+'…')}return}
  if(s.k==='prof'){if(d==='U'||d==='D'){const v=s.sel+(d==='D'?1:-1);if(v>=0&&v<8){s.sel=v;play('focus');mkR()}}else if(k==='Enter'||k===' '){play('select');toast(PROF[s.sel][0]+' isn’t editable in this demo')}return}
- if(s.k==='list'){if(d==='L'||d==='R'){const v=s.sel+(d==='R'?1:-1);if(v>=0&&v<CV.length){s.sel=v;play('focus');mkSel(s)}}
-  else if(k==='Enter'||k===' '){play('select');MK.st.push({k:'det',g:s.sel,tab:0,ds:0});mkGo(1300)}return}
+ if(s.k==='list'){if(d==='L'||d==='R'){const v=s.sel+(d==='R'?1:-1);if(v>=0&&v<(s.items||CV).length){s.sel=v;play('focus');mkSel(s)}}
+  else if(k==='Enter'||k===' '){play('select');MK.st.push({k:'det',g:s.sel,tab:0,ds:0,items:s.items});mkGo(1300)}return}
  if(q||d==='L'||d==='R'){const v=s.tab+(q||(d==='R'?1:-1));if(v>=0&&v<4){s.tab=v;s.ds=0;play('tab');mkR();mkDip()}}
  else if(d&&s.tab!==1&&s.tab!==3){const v=s.ds+(d==='D'?1:-1);if(v>=0&&v<3){s.ds=v;play('focus');mkR()}}
  else if(k==='Enter'||k===' '){play('select');toast(s.tab===0?['Purchases are disabled in this demo','Thanks for rating!','Pinned to Home'][s.ds]:'Purchases are disabled in this demo')}},true);
@@ -885,6 +932,47 @@ window.addEventListener('keydown',e=>{if(!MK.on)return;e.preventDefault();e.stop
 const PROF=[['Gamer Picture','Picture 1'],['Avatar','Customize your avatar'],['Gamertag','MetroDasher'],['Motto','(none)'],['Name','Alex Dash'],['Location','Neon City'],['Bio','(No bio)'],['Account','Gold']];
 const profH=s=>'<div class="mph">Profile</div><div class="mpf"><div class="mpl">'+PROF.map((p,i)=>'<div class="'+(i===s.sel?'sel':'')+'">'+esc(p[0])+'</div>').join('')+'</div><div class="mps">Current Setting<br><small>'+esc(PROF[s.sel][1])+'</small></div></div>';
 function profOpen(){mkOpen();MK.st.push({k:'prof',sel:0});mkR()}
+const PAL=['#4f8a3a','#2d3142','#d9822b','#6a8caf','#c0392b','#e0a82e','#8e44ad','#7f8c8d','#2980b9','#27ae60','#16a085','#34495e'];
+function searchRes(q){q=q.trim().toLowerCase();const items=[];CAT.forEach(([c,L])=>L.forEach((t,i)=>{if(c.toLowerCase().includes(q)||t.toLowerCase().includes(q))items.push([t,i%2,PAL[(t.length+i)%PAL.length],c])}));
+ if(!items.length){toast('No matches for “'+q+'” in digital games, music, tv, movies or apps');return}
+ for(let i=0;i<1000;i++)items.push([GA[i%16]+' '+GN[(i*7+(i>>4))%20]+(i>=320?' '+(Math.floor(i/320)+1):''),i%2,PAL[i%12],GC[(i*3+(i>>3))%5],1000+i*97]);
+ if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();closeModal(1);MK.on=1;MK.busy=0;MK.st=[{k:'list',t:'Search results',n:items.length,sel:0,items,root:1}];mk.classList.add('on');play('guide_open');mkGo(1300)}
+// ===== Profile select (Social -> Sign In or Out), light background, no update screen =====
+const PS={on:0,sel:0,busy:0,t:0},ps=document.createElement('div');ps.id='ps';document.body.appendChild(ps);
+const PSC=[['Player1'],['Create Profile','Want to make a new profile?','ico_32x_Friend'],['Download Profile','Already have an Xbox LIVE profile?','ico_32x_StartParty']];
+const psSpin='<div class="gload"><i class="gspin" style="border-color:#8a8a8a;border-right-color:transparent"></i></div>'+mkLeg;
+function psR(){ps.innerHTML='<div class="psh">sign in or out<small>Choose your profile</small></div><div class="psv"><div class="pst">'+PSC.map((c,i)=>'<div class="pcol'+(i===PS.sel?' sel':'')+'" data-i="'+i+'"><div class="pav">'+AVATAR+'</div><div class="ptx">'+(i?'':'<em class="psg"></em>')+'<img alt="" src="'+(i?src(c[2]):av(gpic,32))+'"><b>'+esc(c[0])+'</b>'+(i?'<small>'+esc(c[1])+'</small>':'<small>0 <img class="gsi" alt="" src="'+src('GScore_white')+'"><br>Redeem Code</small>')+'</div></div>').join('')+'<div class="pcol pskip'+(PS.sel===3?' sel':'')+'" data-i="3"><button class="t psk"><span class="ti">'+ic('ico_32x_Friend')+'</span><span class="tl">Skip Sign-In</span></button></div></div></div>'+mkLeg}
+function psOpen(){if(PS.on)return;PS.on=1;PS.busy=1;PS.sel=0;ps.className='on';play('guide_open');ps.innerHTML=psSpin;setTimeout(()=>{psR();ps.classList.add('psi');PS.busy=0},1400)}
+function psClose(q){PS.on=0;clearInterval(PS.t);ps.className='';if(!q)play('back')}
+function psSel(){ps.querySelectorAll('.pcol').forEach((c,i)=>c.classList.toggle('sel',i===PS.sel));ps.classList.toggle('s3',PS.sel===3)}
+function psAct(){play('select');const i=PS.sel;
+ if(i===0){PS.busy=1;ps.classList.add('signing');let n=0;const g=$('.psg',ps);g.textContent='SIGNING IN .';PS.t=setInterval(()=>{n++;g.textContent='SIGNING IN '+'.'.repeat(n%3+1)},450);
+  setTimeout(()=>{clearInterval(PS.t);ps.style.transition='opacity .4s';ps.style.opacity=0;setTimeout(()=>{psClose(1);ps.style.opacity='';ps.style.transition='';PS.busy=0;toast('Signed in as Player1')},420)},3200)}
+ else if(i===3)psClose();else toast(PSC[i][0]+' isn’t available in this demo')}
+window.addEventListener('keydown',e=>{if(!PS.on)return;e.preventDefault();e.stopImmediatePropagation();if(PS.busy)return;const k=e.key;
+ if(k==='Escape'||k==='Backspace'||k==='b'||k==='B'){psClose();return}
+ if(k==='ArrowRight'||k==='ArrowLeft'){const v=PS.sel+(k==='ArrowRight'?1:-1);if(v>=0&&v<4){PS.sel=v;play('focus');psSel()}return}
+ if(k==='Enter'||k===' ')psAct()},true);
+ps.addEventListener('click',e=>{const c=e.target.closest('.pcol');if(!c||PS.busy)return;const i=+c.dataset.i;if(i===PS.sel)psAct();else{PS.sel=i;play('focus');psSel()}});
+// ===== My Games (carousel) and My Apps (tile grid) =====
+const sv2=(v,b)=>'<svg viewBox="'+v+'" fill="#fff">'+b+'</svg>';
+const AP=[['Groove Music','#0B8A0B',sv2('0 0 64 64','<g fill="none" stroke="#fff" stroke-width="5"><circle cx="30" cy="34" r="22"/><path d="M46 8a24 24 0 0112 14"/></g><circle cx="30" cy="34" r="7"/>'),1],
+ ['Windows Media Center','linear-gradient(#1f6fc2,#0d4a96)','<svg viewBox="0 0 64 64"><circle cx="32" cy="30" r="22" fill="#4aa43a"/><path d="M32 8A22 22 0 0010 30h22z" fill="#e8461e"/><path d="M32 30h22A22 22 0 0032 8z" fill="#7fc0f0"/><path d="M32 30v22a22 22 0 0022-22z" fill="#f2c200"/></svg>',0,'Windows Media Center'],
+ ['Netflix','#b0070f','<b class="nf">NETFLIX</b>',0],
+ ['System Music Player','#0B8A0B',sv2('0 0 64 64','<path d="M26 8h30v34a9 9 0 11-6-8V20H32v28a9 9 0 11-6-8z"/>'),1],
+ ['Internet Explorer','#00c7ff',sv2('0 0 64 64','<circle cx="32" cy="34" r="18" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="90 30"/><path d="M14 34h30" stroke="#fff" stroke-width="7"/><ellipse cx="32" cy="32" rx="30" ry="11" fill="none" stroke="#fff" stroke-width="4" transform="rotate(-25 32 32)"/>'),0],
+ ['Microsoft Movies & TV','#0B8A0B',S.clap,1],
+ ['Picture Viewer','#0B8A0B',sv2('0 0 64 64','<path d="M10 20h12l4-6h12l4 6h12v32H10z"/><circle cx="32" cy="35" r="10" fill="#0B8A0B"/><circle cx="32" cy="35" r="6"/>'),1],
+ ['System Video Player','#0B8A0B',sv2('0 0 64 64','<circle cx="20" cy="18" r="9"/><circle cx="38" cy="18" r="9"/><path d="M8 28h34v22H8zM44 34l12-6v22l-12-6z"/>'),1],
+ ['YouTube','#fff','<svg viewBox="0 0 64 44" class="yt"><rect width="64" height="44" rx="11" fill="#f00"/><path d="M26 12l18 10-18 10z" fill="#fff"/></svg><b class="ytt">YouTube</b>',0]];
+const appsH=s=>'<div class="apg">'+AP.map((a,i)=>'<button class="apt'+(i===s.sel?' sel':'')+(i===8?' ytb':'')+'" style="background:'+a[1]+'" aria-label="'+esc(a[0])+'">'+a[2]+(a[3]?'<span class="tl">'+esc(a[0])+'</span>':a[4]?'<span class="tl wm">'+a[4]+'</span>':'')+'</button>').join('')+'</div>'+'<div class="mph">My Apps</div>';
+function mkStart(st){MK.on=1;MK.busy=0;MK.st=[st];mk.classList.add('on');play('guide_open');mkGo(1000)}
+const appsOpen=()=>mkStart({k:'apps',sel:0,root:1});
+function gamesOpen(){const items=CV.map(c=>[c[0],c[1],c[2],'Games']);mkStart({k:'list',t:'My Games',n:items.length,sel:0,items,root:1,sort:'recently played'})}
+function browseOpen(kind){const kinds=kind==='Movies'?['Movies','TV']:[kind],items=[];
+ kinds.forEach(k=>CAT.find(c=>c[0]===k)[1].forEach((t,i)=>items.push([t,i%2,PAL[(t.length+i)%12],k])));
+ for(let i=0;i<300;i++)items.push([GA[i%16]+' '+GN[(i*7+(i>>4))%20],i%2,PAL[i%12],kinds[i%kinds.length],2000+i*89]);
+ mkStart({k:'list',t:{Games:'Games',Movies:'Movies & TV',Apps:'Apps',Themes:'Themes'}[kind],n:items.length,sel:0,items,root:1,sort:'top downloads'})}
 mk.addEventListener('click',e=>{if(!MK.busy&&e.target===mk)window.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}))});
 })();
 </script>
